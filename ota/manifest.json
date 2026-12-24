@@ -1,8 +1,8 @@
 {
-  "version": 6,
-  "file": "ota/app_v6.lmh",
-  "sha256": "6d59c9d920202a2c9d07ca518e7a9550efb98b325c5f10e17c592af72ba0b303",
-  "size": 993109,
-  "notes": "تحديث جديد لمنصة لمحة التعليمية (الإصدار 6)",
-  "updated_at": "2026-12-23T23:56:22.944Z"
+  "version": 7,
+  "file": "ota/app_v7.lmh",
+  "sha256": "60aeba4c9c1a7a4cdb9865e92b6ec61f1537f77713f446f9e375cba15ae20e34",
+  "size": 994324,
+  "notes": "تحديث جديد لمنصة لمحة التعليمية (الإصدار 7)",
+  "updated_at": "2026-12-24T00:20:11.968Z"
 }
